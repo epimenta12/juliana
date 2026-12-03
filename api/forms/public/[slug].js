@@ -1,4 +1,5 @@
 const { sql, ensureSchema, resolveTermFields } = require('../../_db');
+const { DEFAULT_FORMS } = require('../../_default_forms');
 
 // Limites de upload. A Vercel aceita no máximo ~4,5 MB por requisição e o
 // arquivo viaja em base64 (+33%), então o total de arquivos fica em 3 MB.
@@ -97,6 +98,20 @@ function sanitizeAnswer(field, raw) {
   return { value: s || null };
 }
 
+// Cria no CRM um formulário padrão (ex.: o do Pausa Club) na primeira vez em
+// que o link é aberto. Só roda se o slug ainda não existir; depois disso o
+// formulário é editado normalmente na aba Formulários.
+async function ensureDefaultForm(slug) {
+  const def = DEFAULT_FORMS[slug];
+  if (!def) return;
+  await sql`
+    INSERT INTO forms (slug, title, description, fields, final_page, layout)
+    VALUES (${slug}, ${def.title}, ${def.description}, ${JSON.stringify(def.fields)}::jsonb,
+            ${JSON.stringify(def.final_page)}::jsonb, ${def.layout})
+    ON CONFLICT (slug) DO NOTHING
+  `;
+}
+
 // Rota pública — sem isAuthed: qualquer pessoa com o link deve conseguir
 // abrir o formulário e responder. GET busca a definição, POST envia a
 // resposta — as duas ficam no mesmo arquivo para economizar functions
@@ -106,6 +121,8 @@ module.exports = async (req, res) => {
     await ensureSchema();
     const slug = String(req.query.slug || '').trim().slice(0, 60);
     if (!slug) { res.status(400).json({ error: 'slug inválido' }); return; }
+
+    await ensureDefaultForm(slug);
 
     if (req.method === 'GET') {
       const { rows } = await sql`

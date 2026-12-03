@@ -31,6 +31,8 @@ module.exports = async (req, res) => {
     const email = String(body.email || '').trim().slice(0, 200);
     const program = String(body.program || '').trim().slice(0, 200);
     const source = String(body.source || '').trim().slice(0, 200);
+    const instagram = String(body.instagram || '').trim().slice(0, 200);
+    const observations = String(body.observations || '').trim().slice(0, 2000);
 
     if (!name || (!authed && !phone)) {
       res.status(400).json({ error: 'nome e telefone são obrigatórios' });
@@ -38,8 +40,8 @@ module.exports = async (req, res) => {
     }
 
     const { rows } = await sql`
-      INSERT INTO leads (name, phone, email, program, source, status)
-      VALUES (${name}, ${phone}, ${email}, ${program}, ${source}, 'novo_lead')
+      INSERT INTO leads (name, phone, email, program, source, instagram, observations, status)
+      VALUES (${name}, ${phone}, ${email}, ${program}, ${source}, ${instagram}, ${observations}, 'novo_lead')
       RETURNING id
     `;
     res.status(201).json({ ok: true, id: rows[0].id });

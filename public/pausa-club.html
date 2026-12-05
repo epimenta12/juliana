@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pausa Club 2027 | Uma pausa no meio de São Paulo | Juliana Carvalhaes</title>
-  <meta name="description" content="Pausa Club: uma comunidade viva, seleta e exclusiva de mulheres unidas por desenvolvimento, autoconhecimento e liderança mental. Vivências de reconexão e presença em busca da Pausa, de janeiro a junho de 2027, em São Paulo.">
+  <meta name="description" content="Pausa Club: uma comunidade exclusiva de autoconhecimento, wellness, conexões genuínas e experiências que enriquecem a vida. Grupo fundador, de janeiro a junho de 2027, em São Paulo.">
   <meta name="theme-color" content="#F1EFE6">
   <meta property="og:title" content="Pausa Club 2027 | Uma pausa no meio de São Paulo">
-  <meta property="og:description" content="Vivências de reconexão e presença em busca da Pausa. Um compromisso com você mesma. Convite para o grupo fundador.">
+  <meta property="og:description" content="Para mulheres que desejam conquistar o mundo sem se perderem de si mesmas. Convite para o grupo fundador.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://institutodemeditacao.com.br/img/pausa/evento-espelho.jpg">
   <meta property="og:locale" content="pt_BR">
@@ -83,7 +83,9 @@
     .hero h1{font-family:var(--fh);font-weight:400;text-transform:uppercase;font-size:clamp(3.4rem,10vw,7rem);line-height:.92;color:var(--olive);margin:.2rem 0 1rem}
     .hero .sub{font-size:clamp(1.5rem,3vw,2.2rem)}
     .hero .impact{margin-top:2rem;max-width:30rem;font-size:1.05rem}
-    .hero .cap{margin-top:2rem}
+    .hero .cap{margin-top:1.6rem}
+    .hero .cta-row{margin-top:2rem}
+    .hero .sub{max-width:34rem;line-height:1.2}
     .hero-photo{position:relative;max-width:25rem;justify-self:end;width:100%}
     .hero-photo::before{content:'';position:absolute;inset:-1.8rem -1.8rem 2rem 2rem;background:var(--sage);border-radius:50% 50% 24px 24px;z-index:0;opacity:.8}
     .hero-photo img{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:200px 200px 28px 28px}
@@ -93,9 +95,12 @@
     #conexao p.lead{max-width:36rem}
 
     /* 04 · o que é */
-    .pills{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.4rem}
-    .pills span{font-size:.9rem;padding:.55rem 1.2rem;border-radius:999px;background:rgba(216,222,203,.65);color:var(--olive)}
-    .center .pills{justify-content:center}
+    #o-que-e .h2{max-width:34rem;margin-left:auto;margin-right:auto}
+    .blocks{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3rem}
+    .blk{background:rgba(248,247,241,.8);border-radius:28px;padding:2rem 1.7rem;box-shadow:0 18px 44px -32px rgba(85,102,74,.4)}
+    .blk h3{font-family:var(--fh);font-weight:400;font-size:1.5rem;line-height:1.15;color:var(--olive);margin-bottom:.7rem}
+    .blk p{font-size:.95rem}
+    .fine-note{text-align:center;font-size:.82rem;opacity:.7;margin-top:1.4rem}
 
     /* 05 · pilares */
     .cols4{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1.5rem,3vw,2.5rem);margin-top:3rem;text-align:center}
@@ -236,6 +241,7 @@
       .hero-photo{margin:1rem auto 0;justify-self:center}
       .cols4,.facts{grid-template-columns:1fr 1fr}
       .jul-photo{max-width:24rem}
+      .blocks{grid-template-columns:1fr}
     }
     @media (max-width:760px){
       .hero-photo{max-width:none;justify-self:stretch;margin-top:.8rem}
@@ -270,7 +276,7 @@
         <li><a href="#juliana">Juliana</a></li>
         <li><a href="#faq">Perguntas</a></li>
       </ul>
-      <button class="btn small js-apply" data-source="Cabeçalho">Quero fazer parte</button>
+      <button class="btn small js-apply" data-source="Cabeçalho">Quero solicitar meu convite</button>
     </div>
   </header>
 
@@ -280,9 +286,12 @@
       <div>
         <p class="scr rv">um movimento · 2027</p>
         <h1 class="rv d1">Pausa Club</h1>
-        <p class="it sub rv d2">Uma pausa no meio de São Paulo.</p>
-        <p class="impact rv d3">Vivências de reconexão e presença em busca da Pausa. Um compromisso com você mesma.</p>
-        <p class="cap rv d3">Janeiro a junho de 2027 · 15 a 20 mulheres</p>
+        <p class="it sub rv d2">Para mulheres que desejam conquistar o mundo sem se perderem de si mesmas.</p>
+        <p class="impact rv d3">Uma comunidade exclusiva de autoconhecimento, wellness, conexões genuínas e experiências que enriquecem a vida. Novas conexões. Infinitas possibilidades.</p>
+        <div class="cta-row rv d3">
+          <button class="btn js-apply" data-source="Topo">Quero solicitar meu convite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        </div>
+        <p class="cap rv d3">Grupo fundador · Janeiro a junho de 2027 · São Paulo</p>
       </div>
       <div class="hero-photo rv d2">
         <img src="/img/pausa/evento-espelho.jpg" alt="Juliana e Sabrina ao lado de um espelho com o nome Frequência, entre flores" width="900" height="1350" fetchpriority="high">
@@ -293,11 +302,13 @@
   <!-- 03 · TEXTO DE CONEXÃO COM O PÚBLICO + BOTÃO -->
   <section id="conexao" class="wash-b">
     <div class="ctn narrow center">
-      <p class="scr rv">a pergunta</p>
-      <h2 class="it q rv d1">Quem aqui sente que sabe o que fazer, mas não consegue sustentar?</h2>
-      <p class="lead mid rv d2">O Pausa Club são vivências de reconexão e presença para respirar, conversar de verdade e se reconhecer entre mulheres. Sem a pressão de performar, competir ou prospectar.</p>
+      <p class="scr rv">uma pergunta</p>
+      <h2 class="it q rv d1">Você construiu uma vida cheia de conquistas. Mas quanto espaço existe nela para você?</h2>
+      <p class="lead mid rv d2">Entre decisões, responsabilidades, negócios e família, é fácil preencher a agenda e deixar de nutrir aquilo que nos sustenta.</p>
+      <p class="lead mid rv d2" style="margin-top:1rem">E, muitas vezes, quanto mais crescemos, mais difícil se torna encontrar pessoas com quem podemos simplesmente ser.</p>
+      <p class="lead mid rv d3" style="margin-top:1rem">O Pausa Club nasce para transformar essa realidade. Um espaço onde mulheres admiráveis não precisam provar nada. Apenas estar, compartilhar, aprender e crescer juntas.</p>
       <div class="cta-row rv d3">
-        <button class="btn js-apply" data-source="Após a conexão">Quero receber o convite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        <button class="btn js-apply" data-source="Após a conexão">Quero solicitar meu convite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
       </div>
     </div>
   </section>
@@ -306,11 +317,18 @@
   <section id="o-que-e" class="wash-c">
     <div class="ctn narrow center">
       <p class="scr rv">o que é o Pausa Club</p>
-      <h2 class="h2 rv d1">Uma comunidade viva, seleta e exclusiva</h2>
-      <p class="lead mid rv d2" style="max-width:36rem">Um movimento de mulheres unidas por desenvolvimento, autoconhecimento e liderança mental. Da experiência ao estilo de vida.</p>
-      <div class="pills rv d3">
-        <span>Novas referências</span><span>Novas amizades</span><span>Novos negócios</span><span>Novos contatos</span><span>Vivências exclusivas</span><span>Crescer em grupo</span>
+      <h2 class="h2 rv d1">Mais do que um clube. Uma escolha de estilo de vida.</h2>
+      <p class="lead mid rv d2" style="max-width:38rem">O Pausa Club é uma comunidade exclusiva de mulheres que compartilham valores, cultivam o autoconhecimento e reconhecem que o verdadeiro sucesso também passa pela saúde mental, pela qualidade de vida e pela qualidade das suas relações.</p>
+      <p class="lead mid rv d2" style="max-width:38rem;margin-top:1rem">Uma comunidade viva, que transcende os encontros presenciais e se fortalece na convivência, nas trocas, nas descobertas e nas experiências compartilhadas.</p>
+      <p class="lead mid rv d3" style="max-width:38rem;margin-top:1rem">Um espaço para nutrir a mente, ampliar perspectivas, construir novas amizades e viver momentos que nos lembrem do prazer de estar presentes.</p>
+    </div>
+    <div class="ctn">
+      <div class="blocks">
+        <div class="blk rv"><h3>Encontros mensais exclusivos</h3><p>Imersões em wellness, autoconhecimento e desenvolvimento humano, com experiências cuidadosamente selecionadas pela nossa curadoria, respeitando o momento e as necessidades da comunidade.</p></div>
+        <div class="blk rv d1"><h3>Uma comunidade viva</h3><p>Um grupo privado de WhatsApp para compartilhar reflexões, inspirações, descobertas, recomendações e experiências. Um espaço de troca, apoio e conexão que permanece ativo para além dos encontros presenciais.</p></div>
+        <div class="blk rv d2"><h3>Experiências que aproximam</h3><p>Jantares, cafés, exposições, teatro, cinema, visitas a museus e outras oportunidades de convivência que poderão surgir espontaneamente a partir dos interesses e das iniciativas das integrantes.</p></div>
       </div>
+      <p class="fine-note rv">As experiências complementares são opcionais e poderão envolver investimentos individuais.</p>
     </div>
   </section>
 
@@ -320,13 +338,13 @@
       <p class="scr rv">proposta de valor</p>
       <h2 class="h2 rv d1">Quatro pilares</h2>
       <div class="cols4">
-        <div class="col rv"><div class="n">01</div><h3>Autoconhecimento</h3><p>Liderança mental e inteligência emocional.</p></div>
-        <div class="col rv d1"><div class="n">02</div><h3>Wellness</h3><p>Meditação, movimento e bem-estar.</p></div>
-        <div class="col rv d2"><div class="n">03</div><h3>Pertencimento</h3><p>Escuta, confiança e relações genuínas.</p></div>
-        <div class="col rv d3"><div class="n">04</div><h3>Novas experiências</h3><p>Criatividade, cultura e vivências sensoriais.</p></div>
+        <div class="col rv"><div class="n">01</div><h3>Autoconhecimento</h3><p>Desenvolver clareza mental, inteligência emocional e consciência para fazer escolhas mais alinhadas com quem você é.</p></div>
+        <div class="col rv d1"><div class="n">02</div><h3>Wellness</h3><p>Cultivar saúde mental, equilíbrio e vitalidade por meio da meditação, do movimento e de práticas de bem-estar.</p></div>
+        <div class="col rv d2"><div class="n">03</div><h3>Pertencimento</h3><p>Construir relações genuínas com mulheres que compartilham valores, desafios e o desejo de evoluir.</p></div>
+        <div class="col rv d3"><div class="n">04</div><h3>Novas experiências</h3><p>Sair do automático, despertar a criatividade e ampliar o repertório por meio de vivências cuidadosamente selecionadas.</p></div>
       </div>
       <div class="cta-row rv">
-        <button class="btn js-apply" data-source="Após os pilares">Quero fazer parte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+        <button class="btn js-apply" data-source="Após os pilares">Quero solicitar meu convite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
       </div>
     </div>
   </section>
@@ -335,12 +353,13 @@
   <section id="para-quem" class="wash-d">
     <div class="ctn narrow center">
       <p class="scr rv">para quem é</p>
-      <h2 class="h2 rv d1">Um espaço de confiança</h2>
-      <p class="lead mid rv d2" style="max-width:38rem">Para empresárias, executivas, profissionais liberais e líderes que desejam conversas profundas, sem a pressão de performar, competir ou prospectar clientes.</p>
+<h2 class="h2 rv d1">Para mulheres que escolheram continuar evoluindo</h2>
+      <p class="lead mid rv d2" style="max-width:38rem">Empresárias, executivas, empreendedoras e líderes que valorizam conversas profundas, relações de qualidade e experiências com propósito.</p>
+      <p class="lead mid rv d2" style="max-width:38rem;margin-top:1rem">Mulheres que desejam ampliar seu círculo de convivência, cuidar da saúde mental e construir uma vida em que sucesso e bem-estar caminhem juntos.</p>
       <div class="dots rv d3">
         <span>Confidencialidade</span><span>Escuta sem julgamento</span><span>Respeito às diferenças</span><span>Liberdade de não compartilhar</span><span>Consentimento para fotos</span>
       </div>
-      <p class="it rv" style="font-size:1.45rem;margin-top:2.2rem">Acesso por convite ou indicação, com curadoria.</p>
+      <p class="it rv" style="font-size:1.45rem;margin-top:2.2rem">Não é sobre ter mais um compromisso na agenda. É sobre reservar um espaço para aquilo que realmente importa.</p>
     </div>
   </section>
 
@@ -351,9 +370,9 @@
       <h2 class="h2 rv d1">Como funciona</h2>
       <div class="facts">
         <div class="fact rv"><div class="it">Janeiro a junho de 2027</div><p>Primeiro ciclo</p></div>
-        <div class="fact rv d1"><div class="it">Vivências</div><p>Presenciais, uma por mês</p></div>
+        <div class="fact rv d1"><div class="it">Vivências</div><p>Presenciais e mensais</p></div>
         <div class="fact rv d2"><div class="it">Sextas-feiras</div><p>Das 8h às 13h</p></div>
-        <div class="fact rv d3"><div class="it">15 a 20 mulheres</div><p>Um grupo intimista</p></div>
+        <div class="fact rv d3"><div class="it">Até 20 mulheres</div><p>Um grupo intimista</p></div>
       </div>
     </div>
   </section>
@@ -375,7 +394,7 @@
       </div>
       <div class="center">
         <div class="cta-row rv">
-          <button class="btn js-apply" data-source="Após a programação">Quero viver essas vivências <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+          <button class="btn js-apply" data-source="Após a programação">Quero solicitar meu convite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
         </div>
       </div>
     </div>
@@ -391,13 +410,15 @@
       <div class="mem">
         <div class="rv">
           <ul>
-            <li>Vivências ao longo do semestre</li>
-            <li>Grupo exclusivo das integrantes</li>
-            <li>Contatos e momentos abertos só para o clube</li>
-            <li>Curadoria de referências da Juliana</li>
-            <li>Prioridade em retiros e eventos</li>
+            <li>Participação na comunidade ao longo do ciclo</li>
+            <li>Encontros presenciais mensais com curadoria exclusiva</li>
+            <li>Vivências de wellness, autoconhecimento e desenvolvimento humano</li>
+            <li>Acesso à comunidade privada de WhatsApp</li>
+            <li>Curadoria de conteúdos, reflexões e inspirações</li>
+            <li>Oportunidades de convivência e experiências complementares</li>
+            <li>Prioridade em retiros e experiências especiais</li>
           </ul>
-          <p class="fine">Spas, viagens e mini-retiros são opcionais e avisados com antecedência.</p>
+          <p class="fine">Experiências complementares, spas, viagens e mini-retiros são opcionais, avisados com antecedência e podem envolver investimentos individuais.</p>
         </div>
         <div class="price rv d1">
           <p class="cap">Investimento · fundadoras</p>
@@ -409,12 +430,27 @@
     </div>
   </section>
 
-  <!-- 10 · FOTOS E VÍDEOS DAS EXPERIÊNCIAS -->
+  <!-- 09b · A VIDA ENTRE OS ENCONTROS -->
+  <section id="entre-encontros" class="wash-d">
+    <div class="ctn narrow center">
+      <p class="scr rv">convivência</p>
+      <h2 class="h2 rv d1">A vida acontece entre os encontros</h2>
+      <p class="lead mid rv d2" style="max-width:38rem">Acreditamos que as conexões mais significativas não acontecem apenas em encontros programados.</p>
+      <p class="lead mid rv d2" style="max-width:38rem;margin-top:1rem">Elas nascem nas conversas espontâneas, nos interesses compartilhados, em um café sem pressa, em um jantar, em uma exposição ou simplesmente na possibilidade de ter com quem dividir uma descoberta.</p>
+      <p class="lead mid rv d3" style="max-width:38rem;margin-top:1rem">O Pausa Club é também um convite para enriquecer a vida social, cultural e emocional, ao lado de mulheres que compartilham valores e o desejo de continuar evoluindo.</p>
+      <p class="it rv" style="font-size:1.45rem;margin-top:2.2rem">Porque tão importante quanto aquilo que vivemos é com quem escolhemos viver.</p>
+    </div>
+  </section>
+
+  <!-- 10 · PROVA SOCIAL: FOTOS E VÍDEOS DO FREQUÊNCIA -->
   <section id="galeria" class="wash-b">
     <div class="ctn">
       <div class="center">
-        <p class="scr rv">um pouco do universo</p>
-        <h2 class="h2 rv d1">Vivências para respirar</h2>
+        <p class="scr rv">Frequência · 04/12/2026</p>
+        <h2 class="h2 rv d1">Assim nasce o Pausa Club</h2>
+        <p class="lead mid rv d2" style="max-width:38rem">O que acontece quando mulheres especiais se permitem fazer uma pausa, compartilhar experiências e criar novas possibilidades juntas?</p>
+        <p class="lead mid rv d2" style="max-width:38rem;margin-top:1rem">O Frequência foi a primeira expressão desse movimento. Uma manhã de presença, conexão, autoconhecimento e criação consciente, que revelou o poder de reunir mulheres que compartilham o desejo de viver com mais propósito.</p>
+        <p class="it rv d3" style="font-size:1.45rem;margin-top:1.4rem">E isso foi apenas o começo.</p>
       </div>
       <div class="gal rv d2">
         <figure class="tall"><img src="/img/pausa/evento-escrita.jpg" alt="Participantes escrevendo sobre tapetes de yoga durante a vivência" style="object-position:78% 55%" loading="lazy"></figure>
@@ -435,16 +471,17 @@
       <div>
         <p class="cap rv">muito prazer, eu sou</p>
         <h2 class="rv d1" style="margin:.4rem 0 0"><span class="nm">Juliana</span><br><span class="nm2">Carvalhaes</span></h2>
-        <p class="role rv d1">Mãe, esposa e empresária. Líder de grandes mentes.</p>
+        <p class="role rv d1"><span class="cap" style="display:block;margin-bottom:.35rem">Fundadora e curadora do Pausa Club</span>Mãe, esposa, empresária e mentora de grandes mentes.</p>
         <div class="stats rv d2">
           <div><div class="v">15 mil</div><div class="l">pessoas impactadas</div></div>
           <div><div class="v">22</div><div class="l">anos de autoconhecimento</div></div>
           <div><div class="v">15</div><div class="l">cidades em 12 anos</div></div>
         </div>
-        <p class="it tese rv">Transformo sua mente em um ativo de clareza, decisão e performance sustentável.</p>
-        <p class="txt rv">Minha história não começa com meditação. Começa com muita instabilidade. Foram 20 anos de jornada até parar de tentar caber e começar a construir. O Pausa Club nasce da força que encontrei em comunidade.</p>
+        <p class="txt rv" style="margin-bottom:1rem">Há mais de duas décadas, dedico minha vida ao estudo e à prática da meditação, do autoconhecimento e do desenvolvimento humano, ajudando líderes, empresários e profissionais de alta performance a cultivarem uma mente mais consciente, estável e presente.</p>
+        <p class="it tese rv">Crescer individualmente é importante, mas crescer cercada de pessoas que nos inspiram transforma a experiência.</p>
+        <p class="txt rv">O Pausa Club nasce também de um desejo pessoal: criar o espaço que eu mesma gostaria de frequentar. Um lugar onde mulheres que tanto entregam ao mundo possam se nutrir, se inspirar e evoluir juntas.</p>
         <div class="cta-row rv">
-          <button class="btn js-apply" data-source="Após Juliana">Quero fazer parte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+          <button class="btn js-apply" data-source="Após Juliana">Quero solicitar meu convite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
         </div>
       </div>
     </div>
@@ -476,6 +513,7 @@
       </div>
       <div class="faq rv d2">
         <details><summary>Quando acontecem os encontros?</summary><div class="ans">Uma sexta-feira por mês, das 8h às 13h, de janeiro a junho de 2027.</div></details>
+        <details><summary>Quantas mulheres participam?</summary><div class="ans">O grupo fundador terá até 20 mulheres, para que a convivência seja próxima e a curadoria, cuidadosa.</div></details>
         <details><summary>Quanto custa?</summary><div class="ans">Para o grupo fundador: 6x de R$ 350, ou R$ 2.100 à vista pelo ciclo completo. Depois deste primeiro grupo, a entrada é por indicação, com preço sujeito a reajuste.</div></details>
         <details><summary>Como entro?</summary><div class="ans">Por convite ou indicação, com curadoria. Você preenche o formulário de perfil, a equipe analisa e, sendo aprovada, recebe o convite para o ciclo. <a href="#convite">Quero preencher o formulário</a>.</div></details>
         <details><summary>A indicação garante a vaga?</summary><div class="ans">Não. Todas as indicadas passam pela mesma curadoria.</div></details>
@@ -490,9 +528,10 @@
     <div class="ctn inv">
       <div>
         <p class="scr rv">o convite</p>
-        <h2 class="it big rv d1">Você está recebendo o convite para fazer parte do grupo fundador.</h2>
+        <h2 class="it big rv d1">Que em 2027, cuidar de si mesma não seja mais aquilo que você faz quando sobra tempo.</h2>
         <span class="tick rv"></span>
-        <p class="lead rv d2">Um grupo seleto e exclusivo: poucas mulheres, escolhidas uma a uma.</p>
+        <p class="lead rv d2">Que seja uma escolha. Um compromisso. Um estilo de vida. Ao lado de mulheres que também escolheram crescer, evoluir e viver com mais consciência.</p>
+        <p class="it rv d2" style="font-size:1.5rem;margin-top:1.2rem">O Pausa Club começa com você.</p>
       </div>
       <div class="rv d2">
         <div class="formcard" id="formInline"></div>
@@ -505,7 +544,7 @@
     <div class="ctn foot-in">
       <div>
         <div class="brand">Pausa Club<i>2027</i></div>
-        <p class="it tag">Uma pausa no meio de São Paulo.</p>
+        <p class="it tag">Uma pausa para si. Uma conexão com o outro. Uma nova maneira de viver.</p>
       </div>
       <nav class="foot-links" aria-label="Rodapé">
         <a href="https://www.instagram.com/julianacarvalhaes_" target="_blank" rel="noopener">@julianacarvalhaes_</a>
@@ -628,7 +667,7 @@
         loadForm().then(function(form){
           var key=Math.random().toString(36).slice(2,6);
           el.innerHTML=
-            '<h3>Quero fazer parte do Pausa Club</h3>'+
+            '<h3>Quero solicitar meu convite</h3>'+
             (form.description?'<p class="hint">'+esc(form.description)+'</p>':'<p class="hint"></p>')+
             '<form novalidate>'+
               form.fields.map(function(f,i){return fieldHTML(f,'f'+key+i);}).join('')+
@@ -674,7 +713,7 @@
             });
           });
         }).catch(function(){
-          el.innerHTML='<h3>Quero fazer parte do Pausa Club</h3><p class="hint">Não conseguimos carregar o formulário agora. Fale com a gente pelo WhatsApp e já te passamos os próximos passos.</p><a class="btn" href="'+WA+'" target="_blank" rel="noopener">Falar no WhatsApp '+ARROW+'</a>';
+          el.innerHTML='<h3>Quero solicitar meu convite</h3><p class="hint">Não conseguimos carregar o formulário agora. Fale com a gente pelo WhatsApp e já te passamos os próximos passos.</p><a class="btn" href="'+WA+'" target="_blank" rel="noopener">Falar no WhatsApp '+ARROW+'</a>';
         });
       }
 
